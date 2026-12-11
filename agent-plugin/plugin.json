@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "trace-mcp",
+  "description": "Check RunPod, Lightning AI, and AWS resource state; diagnose GPU/cloud problems and failed deployments through Trace.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Coreltex",
+    "email": "support@coreltex.com",
+    "url": "https://trace.coreltex.com"
+  },
+  "homepage": "https://trace.coreltex.com/docs",
+  "repository": "https://github.com/Hassan-Salum/trace-mcp-plugin",
+  "keywords": [
+    "gpu",
+    "cloud",
+    "mcp",
+    "runpod",
+    "lightning-ai",
+    "aws",
+    "diagnosis"
+  ]
+}
