@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "trace": {
+      "type": "http",
+      "url": "https://mcp.trace.coreltex.com/mcp"
+    }
+  }
+}
